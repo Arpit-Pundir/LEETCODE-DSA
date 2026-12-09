@@ -94,6 +94,7 @@ B.Tech CSE, AKGEC
 | [0268-missing-number](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0410-split-array-largest-sum](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0410-split-array-largest-sum) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0485-max-consecutive-ones) |
 | [0525-contiguous-array](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0525-contiguous-array) |
@@ -262,6 +263,7 @@ B.Tech CSE, AKGEC
 | [0349-intersection-of-two-arrays](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0374-guess-number-higher-or-lower) |
+| [0410-split-array-largest-sum](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -309,6 +311,7 @@ B.Tech CSE, AKGEC
 | [0119-pascals-triangle-ii](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0152-maximum-product-subarray) |
+| [0410-split-array-largest-sum](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0410-split-array-largest-sum) |
 | [0678-valid-parenthesis-string](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0678-valid-parenthesis-string) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -324,6 +327,7 @@ B.Tech CSE, AKGEC
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0410-split-array-largest-sum](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0410-split-array-largest-sum) |
 | [0525-contiguous-array](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -392,6 +396,7 @@ B.Tech CSE, AKGEC
 ## Greedy
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0410-split-array-largest-sum) |
 | [0678-valid-parenthesis-string](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Quickselect
