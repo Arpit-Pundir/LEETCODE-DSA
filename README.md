@@ -141,6 +141,7 @@ B.Tech CSE, AKGEC
 | [0977-squares-of-a-sorted-array](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3983-subsequence-after-one-replacement](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -297,6 +298,7 @@ B.Tech CSE, AKGEC
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/3498-reverse-degree-of-a-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/Arpit-Pundir/LEETCODE-DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
